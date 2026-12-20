@@ -1,7 +1,7 @@
 {
- "notes": "Plano de energia TUFFSJ com frequência mínima da CPU em 100% (o plano que você já tem é atualizado sozinho).",
- "sha256": "11b06db0bd8460362bb60ef5269d4dc87f82a7a7b493dd49790856dbe628579f",
- "signature": "JIHA+KH+A2aD/p7HX7UTiL2Ctf1HZ9cXgHhuQ+tp6hcagRcH8GCDDbQv3IU+aOMhT8OwinojTgQNKvh1Mkz7Cg==",
- "url": "https://raw.githubusercontent.com/tuffsj/TUFFSJ-Boost-Updates/a84bc337501ef5bab5946cdbf64be2a3f1df89ef/TUFFSJ_BOOST_SETUP_FINAL.exe",
- "version": "1.1.3"
+ "notes": "Debloat completo de um clique, CS Pro CFG com todos os jogadores à vista, boost do processador em Agressivo, limpeza das opções de inicialização do CS2 e FPS/ping na tela com a CFG TUFFSJ.",
+ "sha256": "af622dd66962e340759fb8bb3de0248154bf70504cedf4473fc7b24d0802a540",
+ "signature": "++AhwnzNO/FbVO8G6p20K4noy25HVRUTzBxum8FqfKLlj+noLV0tFTEnOfWQOEpRWjmTKV2SuIf/1i72P7LiBw==",
+ "url": "https://raw.githubusercontent.com/tuffsj/TUFFSJ-Boost-Updates/6ffbb026159a30c6f89ff65ec7465e5fdcc601cb/TUFFSJ_BOOST_SETUP_FINAL.exe",
+ "version": "1.1.5"
 }
