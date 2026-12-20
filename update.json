@@ -1,7 +1,7 @@
 {
- "notes": "Visual premium novo, ativação logo na abertura, FPS Max mostrando Aplicado e foto do CS Pro CFG sem fundo.",
- "sha256": "f22ca052a1be72c14c38a18acb9f85aa433df3e9935edfb42d88aa398f3f7346",
- "signature": "ryOgPUdG3uTCKTOjAHGrL8L5a15Rf6tgLzR8FKiD+ysxtqQmjlZu5n5JfdoISOh/XoyR6o86AVIKgWz1Kkl1Aw==",
- "url": "https://raw.githubusercontent.com/tuffsj/TUFFSJ-Boost-Updates/c92c21a49c489a9b169c468f3c20cc060314a1d5/TUFFSJ_BOOST_SETUP_FINAL.exe",
- "version": "1.1.2"
+ "notes": "Plano de energia TUFFSJ com frequência mínima da CPU em 100% (o plano que você já tem é atualizado sozinho).",
+ "sha256": "11b06db0bd8460362bb60ef5269d4dc87f82a7a7b493dd49790856dbe628579f",
+ "signature": "JIHA+KH+A2aD/p7HX7UTiL2Ctf1HZ9cXgHhuQ+tp6hcagRcH8GCDDbQv3IU+aOMhT8OwinojTgQNKvh1Mkz7Cg==",
+ "url": "https://raw.githubusercontent.com/tuffsj/TUFFSJ-Boost-Updates/a84bc337501ef5bab5946cdbf64be2a3f1df89ef/TUFFSJ_BOOST_SETUP_FINAL.exe",
+ "version": "1.1.3"
 }
