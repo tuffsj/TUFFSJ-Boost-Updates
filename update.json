@@ -1,7 +1,7 @@
 {
- "notes": "Inicia com o Windows e com o Modo Jogo ligado, como no app antigo.",
- "sha256": "d91ddd258e091dd18a28ebcbfd6403220202c8fe1ad2a1c8f81f48d089df7142",
- "signature": "xA02gKt4c3/JVJNj/1qsyFb0E4GNbwqhZytxcrQ6kLY1crjd2o4qQpr17wwIb8XPMWD30z8T+07k3ZUO1IixCw==",
- "url": "https://raw.githubusercontent.com/tuffsj/TUFFSJ-Boost-Updates/791104740bd96d46eede2dab0de572b46a7ae2bb/TUFFSJ_BOOST_SETUP_FINAL.exe",
- "version": "1.1.1"
+ "notes": "Visual premium novo, ativação logo na abertura, FPS Max mostrando Aplicado e foto do CS Pro CFG sem fundo.",
+ "sha256": "f22ca052a1be72c14c38a18acb9f85aa433df3e9935edfb42d88aa398f3f7346",
+ "signature": "ryOgPUdG3uTCKTOjAHGrL8L5a15Rf6tgLzR8FKiD+ysxtqQmjlZu5n5JfdoISOh/XoyR6o86AVIKgWz1Kkl1Aw==",
+ "url": "https://raw.githubusercontent.com/tuffsj/TUFFSJ-Boost-Updates/c92c21a49c489a9b169c468f3c20cc060314a1d5/TUFFSJ_BOOST_SETUP_FINAL.exe",
+ "version": "1.1.2"
 }
