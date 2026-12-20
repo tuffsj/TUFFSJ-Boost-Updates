@@ -1,11 +1,11 @@
 # TUFFSJ BOOST — download
 
-**Versão atual: 1.1.1**
+**Versão atual: 1.1.2**
 
 Baixe: [TUFFSJ_BOOST_SETUP_FINAL.exe](https://github.com/tuffsj/TUFFSJ-Boost-Updates/raw/download/TUFFSJ_BOOST_SETUP_FINAL.exe)
 
 1. Abra o arquivo baixado e confirme a instalação.
 2. Se o Windows mostrar "O Windows protegeu o computador", clique em **Mais informações** e depois em **Executar assim mesmo**.
-3. Abra o TUFFSJ BOOST, vá em **Configurações** e ative com o seu serial **TUFJ-XXXX-XXXX-XXXX-XXXX**.
+3. Abra o TUFFSJ BOOST, digite o seu serial na tela de ativação que abre sozinha **TUFJ-XXXX-XXXX-XXXX-XXXX**.
 
-SHA-256 do instalador: `d91ddd258e091dd18a28ebcbfd6403220202c8fe1ad2a1c8f81f48d089df7142`
+SHA-256 do instalador: `f22ca052a1be72c14c38a18acb9f85aa433df3e9935edfb42d88aa398f3f7346`
