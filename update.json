@@ -1,7 +1,7 @@
 {
- "notes": "Mira dos pros corrigida para o sistema novo do CS2 (em pixels), botão Copiar viewmodel e benchmark do CS2 em 3 passos simples.",
- "sha256": "0ff6d8c4ef4949bc8c77482a59b29847301915de9b6fc75227687454bc38213e",
- "signature": "hn+SgiDY5vnhlKCgLJNcIHuX12GqjXUFIu2BiSuKte09UlOVkhSRtpHGOyCAaAta0rlqr6ZRJBzW2XHUTG0jCw==",
- "url": "https://raw.githubusercontent.com/tuffsj/TUFFSJ-Boost-Updates/317931674bf72c3af45bf21c713004d6bbc70354/TUFFSJ_BOOST_SETUP_FINAL.exe",
- "version": "1.1.7"
+ "notes": "Menos avisos: a limpeza e a remoção de apps não perguntam mais, e os avisos que ficaram têm o visual do app.",
+ "sha256": "9ee0c640a67fa41dbb12c8e5826c8fd3cc88915bfb58dfa325a9c9a9422d4056",
+ "signature": "eZZFI1BSq53hwHFQZaPgXoQTr5eJu23rhOCYP7fqSorxRV4nZZCLHRp1bPTKe+AtRYp0DzJ6ouZh1VNb21LoAQ==",
+ "url": "https://raw.githubusercontent.com/tuffsj/TUFFSJ-Boost-Updates/764d48d055e956955ce24454719a0b1797f7242a/TUFFSJ_BOOST_SETUP_FINAL.exe",
+ "version": "1.1.8"
 }
