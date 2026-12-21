@@ -1,7 +1,7 @@
 {
- "notes": "Debloat completo de um clique, CS Pro CFG com todos os jogadores à vista, boost do processador em Agressivo, limpeza das opções de inicialização do CS2 e FPS/ping na tela com a CFG TUFFSJ.",
- "sha256": "af622dd66962e340759fb8bb3de0248154bf70504cedf4473fc7b24d0802a540",
- "signature": "++AhwnzNO/FbVO8G6p20K4noy25HVRUTzBxum8FqfKLlj+noLV0tFTEnOfWQOEpRWjmTKV2SuIf/1i72P7LiBw==",
- "url": "https://raw.githubusercontent.com/tuffsj/TUFFSJ-Boost-Updates/6ffbb026159a30c6f89ff65ec7465e5fdcc601cb/TUFFSJ_BOOST_SETUP_FINAL.exe",
- "version": "1.1.5"
+ "notes": "Mira dos pros corrigida para o sistema novo do CS2 (em pixels), botão Copiar viewmodel e benchmark do CS2 em 3 passos simples.",
+ "sha256": "8430c31e97e8049ba405e0111813d73e1145ce9b95ecb77a52b55d1c40820798",
+ "signature": "zKv6ywD3ZY/xUK/LVtTh7mLDSatUjLE84QF+cadfG9SPZOjmBeZYaFMskIo3H8stwsCjBqDtk17JPzol1ntxCw==",
+ "url": "https://raw.githubusercontent.com/tuffsj/TUFFSJ-Boost-Updates/3d496dd0a55c9d015cd7a229329e1e93464353c1/TUFFSJ_BOOST_SETUP_FINAL.exe",
+ "version": "1.1.6"
 }
