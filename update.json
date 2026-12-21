@@ -1,7 +1,7 @@
 {
  "notes": "Mira dos pros corrigida para o sistema novo do CS2 (em pixels), botão Copiar viewmodel e benchmark do CS2 em 3 passos simples.",
- "sha256": "8430c31e97e8049ba405e0111813d73e1145ce9b95ecb77a52b55d1c40820798",
- "signature": "zKv6ywD3ZY/xUK/LVtTh7mLDSatUjLE84QF+cadfG9SPZOjmBeZYaFMskIo3H8stwsCjBqDtk17JPzol1ntxCw==",
- "url": "https://raw.githubusercontent.com/tuffsj/TUFFSJ-Boost-Updates/3d496dd0a55c9d015cd7a229329e1e93464353c1/TUFFSJ_BOOST_SETUP_FINAL.exe",
- "version": "1.1.6"
+ "sha256": "0ff6d8c4ef4949bc8c77482a59b29847301915de9b6fc75227687454bc38213e",
+ "signature": "hn+SgiDY5vnhlKCgLJNcIHuX12GqjXUFIu2BiSuKte09UlOVkhSRtpHGOyCAaAta0rlqr6ZRJBzW2XHUTG0jCw==",
+ "url": "https://raw.githubusercontent.com/tuffsj/TUFFSJ-Boost-Updates/317931674bf72c3af45bf21c713004d6bbc70354/TUFFSJ_BOOST_SETUP_FINAL.exe",
+ "version": "1.1.7"
 }
