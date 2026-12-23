@@ -1,7 +1,7 @@
 {
- "notes": "Novo: overlay de FPS no jogo (FPS, 1% low, CPU e GPU) em Jogos e benchmark, e o Painel agora avisa se a RAM está fora do XMP/EXPO ou em canal único.",
- "sha256": "d689fb3bba14dd0b1a32c9ff40c7757767b9422f70a1c8a0b822347b5eb65e9a",
- "signature": "yp/2k89f+ZWzm9tmnPL4boA8lTbgn+3oBn8ndOd9v40TIiN1IzOySk/onhp6sZ8jwzoi5k+f4VjSFZqTDUK4Ag==",
- "url": "https://raw.githubusercontent.com/tuffsj/TUFFSJ-Boost-Updates/7409553b04854682ee3822d435ee55326c498784/TUFFSJ_BOOST_SETUP_FINAL.exe",
- "version": "1.2.0"
+ "notes": "Nova aba Placa de vídeo: deixa o painel da NVIDIA ou AMD no modo desempenho com um clique, agora com V-Sync desligado, otimização em threads e mais ajustes.",
+ "sha256": "c4adc00968cbdbd12b815a2a5e63d8a39f56c8a6208a01dcccbb56b5bf797355",
+ "signature": "Q0MmEGQ3goNzP4Mg8kvgkqNsb6Ocu+UTF1/RfuTp440QGNeqSTGCas3651WFhfiHiU22Pc5QpSq47NqZahv4BA==",
+ "url": "https://raw.githubusercontent.com/tuffsj/TUFFSJ-Boost-Updates/aac6544419780e6e9f620dbeb87e41698a61a33b/TUFFSJ_BOOST_SETUP_FINAL.exe",
+ "version": "1.2.1"
 }
