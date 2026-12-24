@@ -1,7 +1,7 @@
 {
- "notes": "Ponto verde do menu agora só marca aba nova e some depois que você abre.",
- "sha256": "f2ec1e5a9180eda53ea12a86ebc031243620c56a8f27a7a2f941828120dcc341",
- "signature": "0MGlF+wAfDI4eN80SNyZI0zSDLqy+WTHqL80pc/1qbfVF4dMfBzXfOg6S/8QijtY3KZG4/Va41unouH5HNUNBA==",
- "url": "https://raw.githubusercontent.com/tuffsj/TUFFSJ-Boost-Updates/e1245bc7b7fb627eec1dbea979fbbbee62604890/TUFFSJ_BOOST_SETUP_FINAL.exe",
- "version": "1.2.6"
+ "notes": "Novo: PC recém-formatado (tudo em ordem numa tela) e Gargalo e upgrade (quem segura o seu FPS, medido no jogo). Imagem do resultado para story, Modo Jogo pausa o Windows Update e a nota de cada área vai a 100 com um clique.",
+ "sha256": "7e228208ae49d000696ae6fc3f777ed618673bff3b6f3e1b9cceb9094c923d1a",
+ "signature": "m+uJNY8J0Bv5GGT9Pdj0wi0Rsaj0Ta3rTCV2UdwwSI2ntgN3ozNAbaRzIMCr2dd1XCTsTTknTm7ZSJR99PKYCQ==",
+ "url": "https://raw.githubusercontent.com/tuffsj/TUFFSJ-Boost-Updates/c8cacce750b3dcf9f772b190e239ab488de7904c/TUFFSJ_BOOST_SETUP_FINAL.exe",
+ "version": "1.2.8"
 }
