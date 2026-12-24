@@ -1,7 +1,7 @@
 {
- "notes": "Nova aba Placa de vídeo: deixa o painel da NVIDIA ou AMD no modo desempenho com um clique, agora com V-Sync desligado, otimização em threads e mais ajustes.",
- "sha256": "c4adc00968cbdbd12b815a2a5e63d8a39f56c8a6208a01dcccbb56b5bf797355",
- "signature": "Q0MmEGQ3goNzP4Mg8kvgkqNsb6Ocu+UTF1/RfuTp440QGNeqSTGCas3651WFhfiHiU22Pc5QpSq47NqZahv4BA==",
- "url": "https://raw.githubusercontent.com/tuffsj/TUFFSJ-Boost-Updates/aac6544419780e6e9f620dbeb87e41698a61a33b/TUFFSJ_BOOST_SETUP_FINAL.exe",
- "version": "1.2.1"
+ "notes": "Painel novo: nota grande, processador ao vivo, nota de cada área e suas peças em tempo real. Minhas partidas: cada partida de CS2 rodada a rodada, onde escapou e o que treinar.",
+ "sha256": "0e0b40382c79271da0571e032546fc6a6ab1fd2ba4a7a889d98a7b1cae2d3fa0",
+ "signature": "LrEGnNy8d9zFPr0CiQGkOvWga93h5lSHh3Q1c1qBnWMif5hA38va13uon7dMF/wCdMQMG2ZMuCQaRL2eH1ekCg==",
+ "url": "https://raw.githubusercontent.com/tuffsj/TUFFSJ-Boost-Updates/eb8e14084ae3fe5c65eb8062f5a2b86676fe735d/TUFFSJ_BOOST_SETUP_FINAL.exe",
+ "version": "1.2.2"
 }
