@@ -1,7 +1,7 @@
 {
- "notes": "App mais rápido: a janela abre primeiro e as telas não esperam mais as leituras lentas do Windows. Animações das peças corrigidas.",
- "sha256": "9d550c4b2cb5872e95be35201285f4a952eeb1a84c94e2c2479ff2102f3fe578",
- "signature": "qO8usmPwelhfQvOVlsyqPtOfHr2CzGdeRRVyUQAQVm9edBrCks/Z0Z0GDMhnmHu08TVha1ONbeM0WiTE9wa0Cg==",
- "url": "https://raw.githubusercontent.com/tuffsj/TUFFSJ-Boost-Updates/0be9808f461926f6689c9eed4c044c97aac6819f/TUFFSJ_BOOST_SETUP_FINAL.exe",
- "version": "1.2.4"
+ "notes": "Nota da Limpeza corrigida: sobe depois de limpar e não conta arquivos presos por programas abertos.",
+ "sha256": "9bde8b2c2af4368eea281362c40494cbc335dc7e63a6f7d155a1d3da9f196b72",
+ "signature": "Ii1l0gpEoGgo6UK6om6wyxdehvSCNn/aw2cNi+LPRGuv//5N04XVeZP/QE3uN0WI1ZD4+J+G+a+c72C8aqL9CQ==",
+ "url": "https://raw.githubusercontent.com/tuffsj/TUFFSJ-Boost-Updates/62107f26e09d06931b6d5e90c1ea03e846a543f4/TUFFSJ_BOOST_SETUP_FINAL.exe",
+ "version": "1.2.5"
 }
