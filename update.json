@@ -1,7 +1,7 @@
 {
- "notes": "Painel interativo: clique na nota de uma área e ela é otimizada ali mesmo; Limpar, Liberar RAM e Timer direto no cartão; peças animadas no ritmo do uso.",
- "sha256": "0f7bb04f3c7af2a4364d9683c9d3a8094baa935fc815cb806daf3e0f0f9b1559",
- "signature": "ArkwUCTWalgXVs9LIvgyUVwCDJsd38fvn/BxUw3psLvxdAOHhnI1518eHBfjbwKWfqkBXN6rN/d5jv/hXH0BDw==",
- "url": "https://raw.githubusercontent.com/tuffsj/TUFFSJ-Boost-Updates/0c763be4ffaa7294766c6c3c599a4e0e46c57c84/TUFFSJ_BOOST_SETUP_FINAL.exe",
- "version": "1.2.3"
+ "notes": "App mais rápido: a janela abre primeiro e as telas não esperam mais as leituras lentas do Windows. Animações das peças corrigidas.",
+ "sha256": "9d550c4b2cb5872e95be35201285f4a952eeb1a84c94e2c2479ff2102f3fe578",
+ "signature": "qO8usmPwelhfQvOVlsyqPtOfHr2CzGdeRRVyUQAQVm9edBrCks/Z0Z0GDMhnmHu08TVha1ONbeM0WiTE9wa0Cg==",
+ "url": "https://raw.githubusercontent.com/tuffsj/TUFFSJ-Boost-Updates/0be9808f461926f6689c9eed4c044c97aac6819f/TUFFSJ_BOOST_SETUP_FINAL.exe",
+ "version": "1.2.4"
 }
