@@ -1,7 +1,7 @@
 {
- "notes": "Painel novo: nota grande, processador ao vivo, nota de cada área e suas peças em tempo real. Minhas partidas: cada partida de CS2 rodada a rodada, onde escapou e o que treinar.",
- "sha256": "0e0b40382c79271da0571e032546fc6a6ab1fd2ba4a7a889d98a7b1cae2d3fa0",
- "signature": "LrEGnNy8d9zFPr0CiQGkOvWga93h5lSHh3Q1c1qBnWMif5hA38va13uon7dMF/wCdMQMG2ZMuCQaRL2eH1ekCg==",
- "url": "https://raw.githubusercontent.com/tuffsj/TUFFSJ-Boost-Updates/eb8e14084ae3fe5c65eb8062f5a2b86676fe735d/TUFFSJ_BOOST_SETUP_FINAL.exe",
- "version": "1.2.2"
+ "notes": "Painel interativo: clique na nota de uma área e ela é otimizada ali mesmo; Limpar, Liberar RAM e Timer direto no cartão; peças animadas no ritmo do uso.",
+ "sha256": "0f7bb04f3c7af2a4364d9683c9d3a8094baa935fc815cb806daf3e0f0f9b1559",
+ "signature": "ArkwUCTWalgXVs9LIvgyUVwCDJsd38fvn/BxUw3psLvxdAOHhnI1518eHBfjbwKWfqkBXN6rN/d5jv/hXH0BDw==",
+ "url": "https://raw.githubusercontent.com/tuffsj/TUFFSJ-Boost-Updates/0c763be4ffaa7294766c6c3c599a4e0e46c57c84/TUFFSJ_BOOST_SETUP_FINAL.exe",
+ "version": "1.2.3"
 }
