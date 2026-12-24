@@ -1,7 +1,7 @@
 {
- "notes": "Benchmark do CS2 automático: um clique, abre o mapa, mede e fecha o jogo sozinho. Overlay de FPS com diagnóstico e botão de teste. Rede e ping: botão Testar tudo.",
- "sha256": "066c001c1e5968ce0075de2cebf436bb80c0641163e412892fc12ed87c53b12a",
- "signature": "xmfeTrMy+TXt4RLMgWAkB2eXTWIutSFk9iwF1Jjk5UHYSku2YDSdnO1kHpkcENxClaz660HWdMjQdKQg0TRoAg==",
- "url": "https://raw.githubusercontent.com/tuffsj/TUFFSJ-Boost-Updates/14248e333e836b83eff7d9388cd5dcb7cb475dfb/TUFFSJ_BOOST_SETUP_FINAL.exe",
- "version": "1.2.9"
+ "notes": "Benchmark do CS2 abre o mapa sozinho; antes e depois no próprio cartão, com a imagem para o story.",
+ "sha256": "e7cd2f4d9b8c4a518f5d181a4512395dc53cd23190587063bf80db976307844b",
+ "signature": "adjFszbbKrWtPa7lY0cpujR6e2hQanik8yei1vjhhAfsuBD3G8gtWMrFljLUqtQxeKrOpwugZtjrD8to9ayGDA==",
+ "url": "https://raw.githubusercontent.com/tuffsj/TUFFSJ-Boost-Updates/551cd5ec0aaa4dce5c7a68d0c2d58df03131b0dc/TUFFSJ_BOOST_SETUP_FINAL.exe",
+ "version": "1.3.0"
 }
