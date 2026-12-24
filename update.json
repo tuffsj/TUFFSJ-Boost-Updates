@@ -1,7 +1,7 @@
 {
- "notes": "Painel: clique em Processador, Placa de vídeo ou Memória RAM para ver o gráfico ao vivo dela.",
- "sha256": "f20e1609de6fb6b417965e33ef8155fc865116eb5820758b50a9f48c4ab6c886",
- "signature": "2MUCUKKXDMieH7IrcM40SXDHpn385zsuLdq8XuYuZ01/ajDzPCE3kY+nTRRS3Z3YvV8CfTtOIn3f8DHqBD/1Aw==",
- "url": "https://raw.githubusercontent.com/tuffsj/TUFFSJ-Boost-Updates/91f2b0534d32b348aa5910129c9518ffcdf1d523/TUFFSJ_BOOST_SETUP_FINAL.exe",
- "version": "1.3.1"
+ "notes": "PresentMon da Intel já vem junto: o benchmark mede FPS sem instalar nada. Ícone do TUFFSJ BOOST na barra de tarefas.",
+ "sha256": "4744f4b30849c63fc6217adaf93e88adc0cc3b8181cdd2aac721cb7fec89d4a5",
+ "signature": "KKFqRV/FbTf5LqBuhTR/BJAo/cLLBkyFRtNNeJ5TvH2tCDo8SWXx4WbC+Cbb2sw7fp7UbFdrbJ7O4q6NHFGnCA==",
+ "url": "https://raw.githubusercontent.com/tuffsj/TUFFSJ-Boost-Updates/e1a936981f0d72707b3a488d95f22d1341f9f891/TUFFSJ_BOOST_SETUP_FINAL.exe",
+ "version": "1.3.2"
 }
