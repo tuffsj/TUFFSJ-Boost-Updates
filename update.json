@@ -1,7 +1,7 @@
 {
- "notes": "Novo: PC recém-formatado (tudo em ordem numa tela) e Gargalo e upgrade (quem segura o seu FPS, medido no jogo). Imagem do resultado para story, Modo Jogo pausa o Windows Update e a nota de cada área vai a 100 com um clique.",
- "sha256": "7e228208ae49d000696ae6fc3f777ed618673bff3b6f3e1b9cceb9094c923d1a",
- "signature": "m+uJNY8J0Bv5GGT9Pdj0wi0Rsaj0Ta3rTCV2UdwwSI2ntgN3ozNAbaRzIMCr2dd1XCTsTTknTm7ZSJR99PKYCQ==",
- "url": "https://raw.githubusercontent.com/tuffsj/TUFFSJ-Boost-Updates/c8cacce750b3dcf9f772b190e239ab488de7904c/TUFFSJ_BOOST_SETUP_FINAL.exe",
- "version": "1.2.8"
+ "notes": "Benchmark do CS2 automático: um clique, abre o mapa, mede e fecha o jogo sozinho. Overlay de FPS com diagnóstico e botão de teste. Rede e ping: botão Testar tudo.",
+ "sha256": "066c001c1e5968ce0075de2cebf436bb80c0641163e412892fc12ed87c53b12a",
+ "signature": "xmfeTrMy+TXt4RLMgWAkB2eXTWIutSFk9iwF1Jjk5UHYSku2YDSdnO1kHpkcENxClaz660HWdMjQdKQg0TRoAg==",
+ "url": "https://raw.githubusercontent.com/tuffsj/TUFFSJ-Boost-Updates/14248e333e836b83eff7d9388cd5dcb7cb475dfb/TUFFSJ_BOOST_SETUP_FINAL.exe",
+ "version": "1.2.9"
 }
