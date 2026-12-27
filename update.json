@@ -1,7 +1,7 @@
 {
- "notes": "Visual renovado: gráfico do Painel com escala de 0 a 100% e transições suaves. CS Pro CFG atualizado e CFG do TUFFSJ com 800 DPI. Benchmark abre o mapa pela tecla F13.",
- "sha256": "d2274dfaa8fc52fca76d82f6a41e0688288ef238bef13e47c0074f29292b026f",
- "signature": "HK/73YJy6UXeobh7gN4Enwfv3SOmMjbN8oFAmK6IFCEjMNHCtCawRkYEOpxFydNzZkwk7u0FaNfyhPrDj/fWAQ==",
- "url": "https://raw.githubusercontent.com/tuffsj/TUFFSJ-Boost-Updates/2d12ae1118c819cd48ac485988f908fd7e483f54/TUFFSJ_BOOST_SETUP_FINAL.exe",
- "version": "1.3.5"
+ "notes": "Painel rápido no ícone perto do relógio, aviso de driver de vídeo antigo, limpeza automática semanal opcional e visual novo nas outras telas.",
+ "sha256": "2898eee6124a3278e5acad956803d1f5738290b3bc4a24fa8452b07c3d2f5c47",
+ "signature": "L40LJFnbFeTUSXks77vus1yYqvzRT5d9fqJNMzmzAqALN3X5AaiWerzCxummUXmXooi3KrKnTYvmzs6CtOy/Bg==",
+ "url": "https://raw.githubusercontent.com/tuffsj/TUFFSJ-Boost-Updates/73802269b9cacd23879dbf00e649a04616eeb6f1/TUFFSJ_BOOST_SETUP_FINAL.exe",
+ "version": "1.3.6"
 }
