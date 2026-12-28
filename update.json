@@ -1,7 +1,7 @@
 {
- "notes": "CS Pro CFG com 50 pros conferidos no ProSettings e com foto; editor de config com abas Mira, Viewmodel, HUD e radar e Teclas; Atualizar no jogo sem reiniciar o CS2.",
- "sha256": "9c2beda2bbc2bd4209808a634a472370b2b74dff1160a7ea421a3e9d29f52723",
- "signature": "DYJAmnVLas5qXOb0RocGq4Z+YAaYSzhGkBklux3Pzf/UZ5fbCr6tPHQXsrYQQOhJT8FM5+cSi4kbIQKY17EoDQ==",
- "url": "https://raw.githubusercontent.com/tuffsj/TUFFSJ-Boost-Updates/70ac96559e6d4aa2c84c2dc9fd7c6f03228ae177/TUFFSJ_BOOST_SETUP_FINAL.exe",
- "version": "1.3.8"
+ "notes": "Benchmark do CS2 abre o mapa sozinho; Aplicar no CS2 copia exec com o nome do jogador; Painel rápido menor e sem janelas duplicadas.",
+ "sha256": "6c37248eb2c1452aa0e206f293a48bd8ee60f2d48d8586c862817a031b40266c",
+ "signature": "U4fjFw+yoIbdIwD3McyRNbD3WjGF6uT160LtQ1qoAUMDPMUi32wHTTtIk4a8O01a8VaFK9w2RfrFOh5rGT+JDg==",
+ "url": "https://raw.githubusercontent.com/tuffsj/TUFFSJ-Boost-Updates/f2d2b5d4f43d4c27aad4767c73835240b363460e/TUFFSJ_BOOST_SETUP_FINAL.exe",
+ "version": "1.4.0"
 }
