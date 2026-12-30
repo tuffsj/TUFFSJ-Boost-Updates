@@ -1,7 +1,7 @@
 {
- "notes": "Benchmark do CS2 abre o mapa sozinho; Aplicar no CS2 copia exec com o nome do jogador; Painel rápido menor e sem janelas duplicadas.",
- "sha256": "6c37248eb2c1452aa0e206f293a48bd8ee60f2d48d8586c862817a031b40266c",
- "signature": "U4fjFw+yoIbdIwD3McyRNbD3WjGF6uT160LtQ1qoAUMDPMUi32wHTTtIk4a8O01a8VaFK9w2RfrFOh5rGT+JDg==",
- "url": "https://raw.githubusercontent.com/tuffsj/TUFFSJ-Boost-Updates/f2d2b5d4f43d4c27aad4767c73835240b363460e/TUFFSJ_BOOST_SETUP_FINAL.exe",
- "version": "1.4.0"
+ "notes": "Temperaturas ao vivo, Quedas de FPS com o suspeito de cada queda, aviso quando uma mudança piora o FPS, erros por partida com veredito a cada 15 e etiqueta em cada ajuste dizendo se ajuda o jogo.",
+ "sha256": "f1e83a52b6001474583dd4c96cf727763b2f8e4fe8a592aeb27f8885faa2628c",
+ "signature": "gnirfkONwNppOrOGBRHFF3rytwPGhlgks2Wr8Ii1UZGWA6a0I97JfHn6gBHASBgTEoZxEpD3Xe+v7yQlOt4HBA==",
+ "url": "https://raw.githubusercontent.com/tuffsj/TUFFSJ-Boost-Updates/ee73f85c85c3e196f36a4b1150fe27098044dd20/TUFFSJ_BOOST_SETUP_FINAL.exe",
+ "version": "1.5.0"
 }
