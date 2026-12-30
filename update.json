@@ -1,7 +1,7 @@
 {
- "notes": "Temperaturas ao vivo, Quedas de FPS com o suspeito de cada queda, aviso quando uma mudança piora o FPS, erros por partida com veredito a cada 15 e etiqueta em cada ajuste dizendo se ajuda o jogo.",
- "sha256": "f1e83a52b6001474583dd4c96cf727763b2f8e4fe8a592aeb27f8885faa2628c",
- "signature": "gnirfkONwNppOrOGBRHFF3rytwPGhlgks2Wr8Ii1UZGWA6a0I97JfHn6gBHASBgTEoZxEpD3Xe+v7yQlOt4HBA==",
- "url": "https://raw.githubusercontent.com/tuffsj/TUFFSJ-Boost-Updates/ee73f85c85c3e196f36a4b1150fe27098044dd20/TUFFSJ_BOOST_SETUP_FINAL.exe",
- "version": "1.5.0"
+ "notes": "Correção: a etiqueta Windows mais leve aparecia como uma caixa grande em Perfis e ajustes.",
+ "sha256": "d980879c979f8656e5be51781105664e3e2dff2197a22b2436380d07e01eeeee",
+ "signature": "TvyBxPvQURlkWTcpvKvZ5LmczxH/W+YxlbCl1aPm2Srn76baTrjCcTgHRhk7zMCpuTciwrewxHj2u5IdY0LAAg==",
+ "url": "https://raw.githubusercontent.com/tuffsj/TUFFSJ-Boost-Updates/d5516fc24d0c46448f5e3c22ca296ffd009501c6/TUFFSJ_BOOST_SETUP_FINAL.exe",
+ "version": "1.5.1"
 }
