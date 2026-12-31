@@ -1,7 +1,7 @@
 {
- "notes": "Overlay como o do Afterburner (frametime com gráfico, temperatura, clock, VRAM e RAM), sem piscar, e aviso quando o jogo está em tela cheia exclusiva.",
- "sha256": "a25d176d3cd0a162c55266eb9fd9079bba46066726feaad8ed1af036c88ad46e",
- "signature": "IKGz2ZRiJcyKZG5mtb+eZy8a1mkElhs1ObTVqIsDP1jlNGHJAK7dgv6mCgI/r5gmrw1bmpnaMHq0HOTKfDNKAg==",
- "url": "https://raw.githubusercontent.com/tuffsj/TUFFSJ-Boost-Updates/90f523a45e1057fdb25b5e702c3ea5f78a3d2f1a/TUFFSJ_BOOST_SETUP_FINAL.exe",
- "version": "1.8.0"
+ "notes": "Treino com um clique no CS2 (granadas com guias do mapa, mira com bots, livre), backup das configs, ping até os servidores da Valve e opções de inicialização explicadas.",
+ "sha256": "ce5c8731604552519a3d5b8ead1a14182ac3b682385ca8a78f1002378c9f6ca5",
+ "signature": "Gdubb76VSYxN3F5ZdUXkuieGhK1BtYAM6AY02B63ng5oUrRhv0oK7ID0sMCvY7e1E8NpLatiRYyWid+WQXE7DQ==",
+ "url": "https://raw.githubusercontent.com/tuffsj/TUFFSJ-Boost-Updates/513a88a686e0c2c62a111647d44131e26fe58fb3/TUFFSJ_BOOST_SETUP_FINAL.exe",
+ "version": "1.9.0"
 }
