@@ -1,7 +1,7 @@
 {
- "notes": "Correção: a etiqueta Windows mais leve aparecia como uma caixa grande em Perfis e ajustes.",
- "sha256": "d980879c979f8656e5be51781105664e3e2dff2197a22b2436380d07e01eeeee",
- "signature": "TvyBxPvQURlkWTcpvKvZ5LmczxH/W+YxlbCl1aPm2Srn76baTrjCcTgHRhk7zMCpuTciwrewxHj2u5IdY0LAAg==",
- "url": "https://raw.githubusercontent.com/tuffsj/TUFFSJ-Boost-Updates/d5516fc24d0c46448f5e3c22ca296ffd009501c6/TUFFSJ_BOOST_SETUP_FINAL.exe",
- "version": "1.5.1"
+ "notes": "Gargalos do teu PC (memória, canais, Resizable BAR, PCIe, Windows de teste), diagnóstico grátis antes de ativar, benchmark avisa limite do processador/memória e temperatura do processador sem HWiNFO pelo PawnIO.",
+ "sha256": "ca975ad1ebb5d07f0ffbd198cc257a030b309d6ce34c5a383b4b0805472551a3",
+ "signature": "shj8FXFD4ddcFMIBv+s40vPTbWrb4SK2X7hmx++DUzGkc4T9Oshgh7xZAVPnKKa9E05zGlTZ4zIP9hP/fkNhAg==",
+ "url": "https://raw.githubusercontent.com/tuffsj/TUFFSJ-Boost-Updates/07443df4a7858da9cbaa62063769db9657b06e10/TUFFSJ_BOOST_SETUP_FINAL.exe",
+ "version": "1.6.0"
 }
