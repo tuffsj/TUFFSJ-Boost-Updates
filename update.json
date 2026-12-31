@@ -1,7 +1,7 @@
 {
- "notes": "Gargalos do teu PC (memória, canais, Resizable BAR, PCIe, Windows de teste), diagnóstico grátis antes de ativar, benchmark avisa limite do processador/memória e temperatura do processador sem HWiNFO pelo PawnIO.",
- "sha256": "ca975ad1ebb5d07f0ffbd198cc257a030b309d6ce34c5a383b4b0805472551a3",
- "signature": "shj8FXFD4ddcFMIBv+s40vPTbWrb4SK2X7hmx++DUzGkc4T9Oshgh7xZAVPnKKa9E05zGlTZ4zIP9hP/fkNhAg==",
- "url": "https://raw.githubusercontent.com/tuffsj/TUFFSJ-Boost-Updates/07443df4a7858da9cbaa62063769db9657b06e10/TUFFSJ_BOOST_SETUP_FINAL.exe",
- "version": "1.6.0"
+ "notes": "19 ajustes novos (108 no total), conferência após reiniciar com Reaplicar e O que muda recolhido em cada ajuste.",
+ "sha256": "def9ad3da1afbf36c25ac6a7d7f8d408d86e2e7ef7d4f90262d2cfa4e09262bd",
+ "signature": "8AXT5Kl1dnwextk66VG5pMx4RtCOFicbYj50+oJ4TlZ2APwyWxw/2zhhv5NFyIBsun+mYGKYKg/c7QmdBDh2CA==",
+ "url": "https://raw.githubusercontent.com/tuffsj/TUFFSJ-Boost-Updates/a2f34ec983301641734843896e2dd1435f2ffbee/TUFFSJ_BOOST_SETUP_FINAL.exe",
+ "version": "1.7.0"
 }
