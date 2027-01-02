@@ -1,7 +1,7 @@
 {
- "notes": "Treino com um clique no CS2 (granadas com guias do mapa, mira com bots, livre), backup das configs, ping até os servidores da Valve e opções de inicialização explicadas.",
- "sha256": "ce5c8731604552519a3d5b8ead1a14182ac3b682385ca8a78f1002378c9f6ca5",
- "signature": "Gdubb76VSYxN3F5ZdUXkuieGhK1BtYAM6AY02B63ng5oUrRhv0oK7ID0sMCvY7e1E8NpLatiRYyWid+WQXE7DQ==",
- "url": "https://raw.githubusercontent.com/tuffsj/TUFFSJ-Boost-Updates/513a88a686e0c2c62a111647d44131e26fe58fb3/TUFFSJ_BOOST_SETUP_FINAL.exe",
- "version": "1.9.0"
+ "notes": "Achar o fps_max ideal do CS2, checagem da taxa do monitor, quedas de FPS mostram quem usa a placa de vídeo e jogo no chiplet com 3D V-Cache",
+ "sha256": "aac681d82228a15736000d15dc945155638df5c51354b3c6348e586d697194d7",
+ "signature": "Z1nXlAyHlKIiFcF5M4U+WnrEir++7h10pKg0K3TCEO9N3Hz/p4wkDbgTFAA5XK02O1mLDr8LTLl+tU6Whu+DDA==",
+ "url": "https://raw.githubusercontent.com/tuffsj/TUFFSJ-Boost-Updates/01ca23784e8eb07cfcda7f9f36fbb8d4b257cf0a/TUFFSJ_BOOST_SETUP_FINAL.exe",
+ "version": "1.10.0"
 }
