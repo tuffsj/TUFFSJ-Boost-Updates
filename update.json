@@ -1,7 +1,7 @@
 {
- "notes": "Achar o fps_max ideal: o limite é reaplicado durante todo o teste, porque o mapa de benchmark zera o fps_max",
- "sha256": "2a85ff99d5b2985de2d4d9442f5e69244a840400f5335303690b15bc53030b29",
- "signature": "uz1dhtdKce69xIE8suL44tOHcpMlurY8lXEf6jPnW2kmPad46z1iT0f1jcOf5H+kpjnGRM2nSnDq/370JxUyBw==",
- "url": "https://raw.githubusercontent.com/tuffsj/TUFFSJ-Boost-Updates/1d5b93bcafc2892fea15e1df4ec254cbcc656ade/TUFFSJ_BOOST_SETUP_FINAL.exe",
- "version": "1.10.2"
+ "notes": "Achar o fps_max ideal testa sem limite e com valores redondos (200, 300, 400…) entre a taxa do monitor e o FPS do PC",
+ "sha256": "e4ef2aa52d095760477dc133153eeeb1d170b8b98f00b84255b397df698e5262",
+ "signature": "eshA0PThEAPImNjm9vfITR0Of0O+71Tj8paPgsCc7hxr2OQNJMKemoLUSii9C3yhvCFlltd6NkIHMfj0KwXACg==",
+ "url": "https://raw.githubusercontent.com/tuffsj/TUFFSJ-Boost-Updates/b3c5a72ccb92412230cfdec14b00bb87b668eac5/TUFFSJ_BOOST_SETUP_FINAL.exe",
+ "version": "1.10.3"
 }
