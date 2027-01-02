@@ -1,7 +1,7 @@
 {
- "notes": "Achar o fps_max ideal só recomenda limite quando o 1% low sobe além da variação normal do teste",
- "sha256": "2f5a67c532cfbeb9f9da202cf4e58e4d58bafd5da4f5eade8512211b47ef71b8",
- "signature": "RTQstYgTf0OWiT4IXKStumcWkuS8QUV4o8pjVCcIml+ofuSKHdWR50HDO31hFPHVO3sZLqOnPQLSv6XdAdDGAQ==",
- "url": "https://raw.githubusercontent.com/tuffsj/TUFFSJ-Boost-Updates/6a751994c3f02a901878488774932ce63053d6ab/TUFFSJ_BOOST_SETUP_FINAL.exe",
- "version": "1.10.4"
+ "notes": "Treino com um clique mostra só os mapas da rotação do competitivo",
+ "sha256": "6bee85ca3866ed2da8d50f89accacb23e8dbb30f20bf1b563388b5c7dc3d44ad",
+ "signature": "FxCn3bprIPZiXsrO65/pVq7GbLGI+SRU+dq7fxDOZkLo2apzpLcq0m05EcX5Hk+cD5XMd1T06rOy4cD91cm7AQ==",
+ "url": "https://raw.githubusercontent.com/tuffsj/TUFFSJ-Boost-Updates/5efd06d1ab6666af420b9cc9abba86be51a9420c/TUFFSJ_BOOST_SETUP_FINAL.exe",
+ "version": "1.10.5"
 }
