@@ -1,7 +1,7 @@
 {
- "notes": "Achar o fps_max ideal do CS2, checagem da taxa do monitor, quedas de FPS mostram quem usa a placa de vídeo e jogo no chiplet com 3D V-Cache",
- "sha256": "aac681d82228a15736000d15dc945155638df5c51354b3c6348e586d697194d7",
- "signature": "Z1nXlAyHlKIiFcF5M4U+WnrEir++7h10pKg0K3TCEO9N3Hz/p4wkDbgTFAA5XK02O1mLDr8LTLl+tU6Whu+DDA==",
- "url": "https://raw.githubusercontent.com/tuffsj/TUFFSJ-Boost-Updates/01ca23784e8eb07cfcda7f9f36fbb8d4b257cf0a/TUFFSJ_BOOST_SETUP_FINAL.exe",
- "version": "1.10.0"
+ "notes": "Achar o fps_max ideal: o CS2 fica aberto entre os três testes e o limite é aplicado mesmo abrindo o mapa pelo menu",
+ "sha256": "3539c05b02f8fd7a86bd5adc4c98e78dd219157d1a1e3cf0e96db1e11fdcaf8a",
+ "signature": "jVTkTArdEejy4Ci3hSaF+Xzr3VC0BxLpi+sgjgZdYOH+PwhfusgQFNsLx1F9o485VLp3Dmtt5vPglv5kl9kmAA==",
+ "url": "https://raw.githubusercontent.com/tuffsj/TUFFSJ-Boost-Updates/3d5efefb3c8f87cfcbceebc8e3d7326183809285/TUFFSJ_BOOST_SETUP_FINAL.exe",
+ "version": "1.10.1"
 }
